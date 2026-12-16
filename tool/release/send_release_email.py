@@ -447,6 +447,7 @@ class Report:
     warnings: list[str]
     aab_stale: bool
     listing: dict | None = None
+    service_account: str = ""
 
     @property
     def issues(self) -> dict[str, str]:
@@ -473,6 +474,11 @@ class Report:
             (None if not self.listing else bool(self.listing.get("privacy_policy_url")),
              "Privacy policy URL" + (f": {self.listing['privacy_policy_url']}"
                                      if self.listing and self.listing.get("privacy_policy_url") else "")),
+            (None, f"Invite the Play service account {self.service_account} in Play Console → "
+                   "Users and permissions (app access + release permissions)"
+             if self.service_account else
+             "Invite the Play service account (client_email from the GCP key JSON) in Play Console → "
+             "Users and permissions"),
             (None, "App content: Data safety, content rating, target audience"),
             (None if not self.listing else bool(self.listing.get("release_track")),
              f"Release track selected: {self.listing['release_track']}"
@@ -491,6 +497,7 @@ def render_text(r: Report) -> str:
         f"Package name:  {r.package}",
         f"Version:       {r.version.previous} -> {r.version.new}",
         f"Build number:  {r.version.previous_build} -> {r.version.new_build}",
+        f"Play service account (add as a user in Play Console): {r.service_account or '(not set)'}",
         "",
     ]
     if r.warnings:
@@ -614,6 +621,10 @@ def render_html(r: Report) -> str:
       {row("Package name", f"<code>{e(r.package)}</code>")}
       {row("Version", f"{e(r.version.previous)} &rarr; {e(r.version.new)}")}
       {row("Build number", f"{e(r.version.previous_build)} &rarr; {e(r.version.new_build)}")}
+      {row("Play service account", (f"<code>{e(r.service_account)}</code><br><span style='font-weight:400;"
+                                    f"color:#6b7280;font-size:12px'>Add this as a user in Play Console → "
+                                    f"Users and permissions, with release permissions</span>")
+                                   if r.service_account else "(not set)")}
     </table>
     <h3 {section}>{e(r.changelog_title)}</h3>
     <ul style="padding-left:18px;font-size:13px;margin:0">{commits}</ul>
@@ -698,6 +709,9 @@ def parse_args() -> argparse.Namespace:
                    help="do not bump; report the current version (use to resend)")
     p.add_argument("--to", metavar="EMAIL[,EMAIL]",
                    help="override REPORT_RECIPIENT, e.g. to also send to the client")
+    p.add_argument("--service-account", metavar="EMAIL",
+                   help="Play service account email (client_email); default: "
+                        "service_account_email in store/android/listing.json")
     p.add_argument("--dry-run", action="store_true",
                    help="change nothing, send nothing; write an HTML preview instead")
     return p.parse_args()
@@ -740,7 +754,8 @@ def main() -> None:
 
     title, commits = git_changelog()
     report = Report(app_name, package, version, title, commits, collect_attachments(),
-                    warnings, aab_stale, listing)
+                    warnings, aab_stale, listing,
+                    args.service_account or (listing or {}).get("service_account_email", ""))
 
     if args.dry_run:
         PREVIEW_PATH.parent.mkdir(parents=True, exist_ok=True)
