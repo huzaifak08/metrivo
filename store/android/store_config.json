@@ -1,0 +1,13 @@
+{
+  "app_name": "Metrivo",
+  "tagline": "Convert anything, instantly.",
+  "icon": "assets/icon/icon.png",
+  "colors": {"top": "#5B4BDB", "bottom": "#1A1636", "accent": "#22D3EE", "text": "#FFFFFF"},
+  "phone_captions": {
+    "01_length": "Convert anything\ninstantly",
+    "02_marla": "Marla and Kanal\nbuilt in",
+    "03_temperature_dark": "Beautiful in\ndark mode",
+    "04_picker": "Pick any unit\nin one tap",
+    "05_data_dark": "10 categories,\n60+ units"
+  }
+}

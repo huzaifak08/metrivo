@@ -1,0 +1,16 @@
+{
+  "app_name": "Metrivo",
+  "package_name": "com.metrivo.app",
+  "category": "Tools",
+  "tags": [
+    "Unit converter",
+    "Calculator",
+    "Tools"
+  ],
+  "contact_email": "abdullahbus234@gmail.com",
+  "privacy_policy_url": "https://github.com/huzaifak08/metrivo/blob/main/docs/privacy-policy.md",
+  "release_track": "Internal testing",
+  "short_description": "Fast, offline unit converter: length, weight, temperature, area, Marla and more.",
+  "full_description": "Metrivo is a fast, clean unit converter that works completely offline. Type a number, pick your units and see the answer instantly — no ads, no sign-up and no internet needed.\n\n10 CATEGORIES, 60+ UNITS\n• Length — millimeters to miles and nautical miles\n• Weight — milligrams to tonnes, ounces, pounds and stone\n• Temperature — Celsius, Fahrenheit and Kelvin, with negative values\n• Area — square meters, acres, hectares, plus Marla and Kanal\n• Volume — milliliters, liters, cups, tablespoons, gallons and more\n• Speed, Time, Data, Pressure and Energy\n\nBUILT FOR SPEED\n• Results update as you type\n• Swap units with a single tap\n• Quick reference shows your value in every other unit at once — tap any row to make it the result\n• See the formula behind each conversion (for example 1 m = 3.28084 ft)\n• Copy the result to the clipboard in one tap\n\nDESIGNED TO FEEL GOOD\n• Clean, modern design with smooth animations\n• Light and dark themes that follow your system setting\n• Works on phones, tablets and foldables\n\nPRIVATE BY DESIGN\nMetrivo needs no permissions and no internet connection. Nothing you type ever leaves your phone, and the app collects no data at all.",
+  "release_notes": "First release of Metrivo: convert length, weight, temperature, area (including Marla and Kanal), volume, speed, time, data, pressure and energy — fully offline."
+}
