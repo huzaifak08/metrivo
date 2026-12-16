@@ -86,7 +86,7 @@ Future<void> start(
   await tester.pumpAndSettle();
 }
 
-/// Saves the current frame to build/store/raw/<name>.png.
+/// Saves the current frame to `build/store/raw/<name>.png`.
 Future<void> capture(WidgetTester tester, String name) async {
   FocusManager.instance.primaryFocus?.unfocus();
   await tester.pumpAndSettle();
