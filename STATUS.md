@@ -1,12 +1,12 @@
-# FAILURE: invalid command
+# RUNNING: run analyze and tests
 
-state: done
-outcome: failure
-operation: invalid command
-trigger: commit c501a7e on main: [play: ...]
-commit: c501a7e586d7979aefa1a5db5692ed9b784674fd
-run: https://github.com/huzaifak08/metrivo/actions/runs/49846595566
-updated: 2026-12-16 16:29 UTC
+state: running
+outcome: running
+operation: run analyze and tests
+trigger: commit ccdeddf on main: [play: test]
+commit: ccdeddff0d75d6c038ea09bd3f9e0016c360eb7f
+run: https://github.com/huzaifak08/metrivo/actions/runs/49853733315
+updated: 2026-12-16 17:02 UTC
 
 ## Result
-- Error: Unknown command '...'. Use one of: release, status, listing, promote, test.
+- Started. Check again in a few minutes.
