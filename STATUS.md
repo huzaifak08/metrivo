@@ -1,12 +1,12 @@
-# SUCCESS: run analyze and tests
+# RUNNING: read Play status
 
-state: done
-outcome: success
-operation: run analyze and tests
-trigger: commit d6cc4f1 on main: [play: test]
-commit: d6cc4f10d2d19a47c9612747f6b8987806ddd9cb
-run: https://github.com/huzaifak08/metrivo/actions/runs/49854350355
-updated: 2026-12-16 17:06 UTC
+state: running
+outcome: running
+operation: read Play status
+trigger: commit d97c5cd on main: [play: status]
+commit: d97c5cd9c38fc37d5bdf62077aee6578adfc0e3b
+run: https://github.com/huzaifak08/metrivo/actions/runs/50310857868
+updated: 2026-12-18 14:02 UTC
 
 ## Result
-- Tests: success
+- Started. Check again in a few minutes.
