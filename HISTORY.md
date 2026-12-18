@@ -1,6 +1,15 @@
 # CI history (newest first)
 
 <!-- run -->
+## 2026-12-18 14:02 UTC: success - read Play status
+
+commit d97c5cd, commit d97c5cd on main: [play: status]
+
+- Play operation: success
+
+https://github.com/huzaifak08/metrivo/actions/runs/50310857868
+
+<!-- run -->
 ## 2026-12-18 14:02 UTC: running - read Play status
 
 commit d97c5cd, commit d97c5cd on main: [play: status]
