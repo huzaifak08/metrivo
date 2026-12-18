@@ -1,6 +1,15 @@
 # CI history (newest first)
 
 <!-- run -->
+## 2026-12-18 14:06 UTC: running - upload store listing and graphics
+
+commit a409e8e, commit a409e8e on main: [play: listing]
+
+- Started. Check again in a few minutes.
+
+https://github.com/huzaifak08/metrivo/actions/runs/50311585228
+
+<!-- run -->
 ## 2026-12-18 14:02 UTC: success - read Play status
 
 commit d97c5cd, commit d97c5cd on main: [play: status]
