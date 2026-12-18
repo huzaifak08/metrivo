@@ -45,4 +45,4 @@ a new effective date.
 ## Contact
 
 If you have questions about this policy, contact us at
-**abdullahbus234@gmail.com**.
+**awanfarrukh550@gmail.com**.
