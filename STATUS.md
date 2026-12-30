@@ -1,24 +1,12 @@
-# SUCCESS: upload store listing and graphics
+# RUNNING: release 1.0.1 (versionCode 108) to alpha
 
-state: done
-outcome: success
-operation: upload store listing and graphics
-trigger: commit a409e8e on main: [play: listing]
-commit: a409e8e7701304c274af8e2b436c95029591cb49
-run: https://github.com/huzaifak08/metrivo/actions/runs/50311585228
-updated: 2026-12-18 14:07 UTC
+state: running
+outcome: running
+operation: release 1.0.1 (versionCode 108) to alpha
+trigger: commit e2c7d91 on main-ohex8y: [play: release 1.0.1 alpha]
+commit: e2c7d915f8811e6f46141092bce8ffaa7fbe0b6c
+run: https://github.com/huzaifak08/metrivo/actions/runs/52678360857
+updated: 2026-12-30 04:22 UTC
 
 ## Result
-- Play operation: success
-
-## Details
-```
-service account: metrivo@metal-arc-485111-q5.iam.gserviceaccount.com  (project metal-arc-485111-q5)
-details: contact email + default language
-listing text: updated
-icon: 1 uploaded
-featureGraphic: 1 uploaded
-phoneScreenshots: 5 uploaded
-committed: listing is live in Play Console
-manual: upload 4 foldable screenshots from store/android/foldable/ (Main store listing → Foldable screenshots); the API has no slot for them
-```
+- Started. Check again in a few minutes.

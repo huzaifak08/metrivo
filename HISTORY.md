@@ -1,6 +1,15 @@
 # CI history (newest first)
 
 <!-- run -->
+## 2026-12-30 04:22 UTC: running - release 1.0.1 (versionCode 108) to alpha
+
+commit e2c7d91, commit e2c7d91 on main-ohex8y: [play: release 1.0.1 alpha]
+
+- Started. Check again in a few minutes.
+
+https://github.com/huzaifak08/metrivo/actions/runs/52678360857
+
+<!-- run -->
 ## 2026-12-18 14:07 UTC: success - upload store listing and graphics
 
 commit a409e8e, commit a409e8e on main: [play: listing]
