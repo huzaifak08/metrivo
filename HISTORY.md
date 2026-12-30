@@ -1,6 +1,20 @@
 # CI history (newest first)
 
 <!-- run -->
+## 2026-12-30 04:28 UTC: success - release 1.0.1 (versionCode 108) to alpha
+
+commit e2c7d91, commit e2c7d91 on main-ohex8y: [play: release 1.0.1 alpha]
+
+- Tests: success
+- Build and upload: success
+- Google Play upload: success (track alpha)
+- GitHub Release (download the .aab): https://github.com/huzaifak08/metrivo/releases/tag/v1.0.1%2B108
+- Report email: skipped
+- main: fast-forwarded to the released commit
+
+https://github.com/huzaifak08/metrivo/actions/runs/52678360857
+
+<!-- run -->
 ## 2026-12-30 04:22 UTC: running - release 1.0.1 (versionCode 108) to alpha
 
 commit e2c7d91, commit e2c7d91 on main-ohex8y: [play: release 1.0.1 alpha]
